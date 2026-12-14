@@ -1,0 +1,7 @@
+interface:
+  display_name: "Paper TeX to Lean 4"
+  short_description: "按论文依赖链将 TeX 算法、引理和定理形式化为 Lean 4 并审计证明"
+  default_prompt: "请用 $lean-formalize 从我的 TeX 主文件出发，核对算法和定理的依赖，生成 Lean 4 证明并逐项审计。"
+
+policy:
+  allow_implicit_invocation: false

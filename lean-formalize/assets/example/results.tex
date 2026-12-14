@@ -1,0 +1,14 @@
+\section{Successful steps}
+\begin{lem}\label{lem:dec}
+Let~$ u,v,r\in\mathbb R $. If~$ r>0 $ and~$ v\le u-r $, then~$ v<u $.
+\end{lem}
+\begin{proof}
+Subtracting a positive number from~$ u $ strictly decreases it.
+\end{proof}
+\begin{thm}\label{thm:success}
+Suppose that the sequences obey Algorithm~\ref{alg:step}.
+For every accepted step~$ k $ with~$ \req{k}>0 $, we have~$ f(x_{k+1})<f(x_k) $.
+\end{thm}
+\begin{proof}
+Use~$ x_{k+1}=y_k $ and apply Lemma~\ref{lem:dec} to~$ u=f(x_k) $,~$ v=f(y_k) $ and~$ r=\req{k} $.
+\end{proof}
