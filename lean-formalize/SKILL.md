@@ -33,4 +33,4 @@ description: 从本地 LaTeX 主文件或多文件论文出发，将算法、引
 
 逐项核对论文陈述和定义、报告实际构建与公理审计结果，区分已验证、已编写但未验证、需补假设和未完成。环境缺少 Lean 时仍可在授权范围内完成映射和源码草稿，明确哪些命令没有执行。只在用户要求时生成补充材料。TeX 更新时先比较快照，沿反向依赖复查所有受影响结果，核对完成后再更新快照，保留既有证明。
 
-本技能借鉴 [Formal Papers 的 formalize 流程](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/.agents/skills/formalize/SKILL.md)。内附的 [tex_outline.py](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/scripts/tex_outline.py) 保留 Google 的原版实现和 [Apache 2.0 许可](scripts/LICENSE)。本地项目可独立使用，无需克隆上游仓库、提供 arXiv 编号或创建 PR。
+本技能整体采用 [Apache 2.0 许可](LICENSE)，工作流借鉴 [Formal Papers 的 formalize 流程](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/.agents/skills/formalize/SKILL.md)。内附的 [tex_outline.py](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/scripts/tex_outline.py) 保留 Google LLC（2026）的原版实现及原有版权与许可声明。本地项目可独立使用，无需克隆上游仓库、提供 arXiv 编号或创建 PR。
