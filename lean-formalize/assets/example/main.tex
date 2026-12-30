@@ -1,0 +1,15 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm,algorithm}
+\newtheorem{lem}{Lemma}
+\newtheorem{thm}{Theorem}
+\newcommand{\req}[1]{r_{#1}}
+\begin{document}
+\section{Update rule}
+Let~$ X $ be a nonempty set, let~$ f:X\to\mathbb R $, and let~$ x_k,y_k\in X $ and~$ \req{k}\in\mathbb R $ for all~$ k\ge 0 $.
+\begin{algorithm}
+\caption{Accept or stay}\label{alg:step}
+For each~$ k\ge 0 $, accept~$ y_k $ if~$ f(y_k)\le f(x_k)-\req{k} $.
+Set~$ x_{k+1}=y_k $ on acceptance and~$ x_{k+1}=x_k $ otherwise.
+\end{algorithm}
+\input{results}
+\end{document}
